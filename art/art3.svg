@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2d00f7"/>
+      <stop offset="100%" style="stop-color:#0a0a0a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" style="stop-color:#f20089;stop-opacity:0.6"/>
+      <stop offset="100%" style="stop-color:#f20089;stop-opacity:0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg3)"/>
+  <circle cx="400" cy="350" r="250" fill="url(#glow)"/>
+  <circle cx="400" cy="350" r="60" fill="none" stroke="#bc00dd" stroke-width="3" opacity="0.8"/>
+  <circle cx="400" cy="350" r="120" fill="none" stroke="#d100d1" stroke-width="2" opacity="0.5"/>
+  <circle cx="400" cy="350" r="180" fill="none" stroke="#e500a4" stroke-width="1.5" opacity="0.3"/>
+  <circle cx="400" cy="350" r="240" fill="none" stroke="#f20089" stroke-width="1" opacity="0.2"/>
+  <text x="400" y="700" font-family="system-ui, sans-serif" font-size="24" fill="#f5f5f5" text-anchor="middle" opacity="0.5">Neon Pulse</text>
+</svg>

@@ -1,0 +1,26 @@
+[
+  {
+    "src": "art/art1.svg",
+    "title": "Art1",
+    "category": "",
+    "description": ""
+  },
+  {
+    "src": "art/art2.svg",
+    "title": "Art2",
+    "category": "",
+    "description": ""
+  },
+  {
+    "src": "art/art3.svg",
+    "title": "Art3",
+    "category": "",
+    "description": ""
+  },
+  {
+    "src": "art/art4.svg",
+    "title": "Art4",
+    "category": "",
+    "description": ""
+  }
+]

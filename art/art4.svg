@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="bg4" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#184e77"/>
+      <stop offset="100%" style="stop-color:#1e1e1e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg4)"/>
+  <rect x="150" y="200" width="200" height="300" fill="#34a0a4" opacity="0.6" rx="8"/>
+  <rect x="300" y="150" width="200" height="400" fill="#52b69a" opacity="0.5" rx="8"/>
+  <rect x="450" y="250" width="200" height="250" fill="#76c893" opacity="0.4" rx="8"/>
+  <rect x="200" y="520" width="400" height="3" fill="#b5e48c" opacity="0.3" rx="2"/>
+  <rect x="220" y="535" width="360" height="2" fill="#d9ed92" opacity="0.2" rx="1"/>
+  <text x="400" y="700" font-family="system-ui, sans-serif" font-size="24" fill="#f5f5f5" text-anchor="middle" opacity="0.5">Urban Layers</text>
+</svg>
